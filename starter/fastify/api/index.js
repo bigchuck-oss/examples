@@ -31,11 +31,11 @@ const html = `
   </head>
   <body>
     <h1>Vercel + Fastify Hello World</h1>
-    <p>
+    <h2>
       This is a starter template for Vercel + Fastify. Requests are
-      rewritten from <code>/*</code> to <code>/api/*</code>, which runs
+      migrated and rewritten from <code>/*</code> to <code>/api/*</code>, which runs
       as a Vercel Function.
-    </p>
+    </h2>
     <p>
         For example, here is the boilerplate code for this route:
     </p>
@@ -43,7 +43,7 @@ const html = `
 <code>import Fastify from 'fastify'
 
 const app = Fastify({
-  logger: true,
+  logger: false,
 })
 
 app.get('/', async (req, res) => {
